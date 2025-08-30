@@ -1,0 +1,174 @@
+body{
+    margin: 0;
+    font-family: "Salsa", cursive;
+}
+.hero{
+    /* min-height: 100vh; */
+    /* background-color: #F99501; */
+    background-image: url('/images/orange-backdrop\ 1.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.paragraph-and-audio {
+    margin-left: 15rem;
+}
+.decoration{
+    width: 200px;
+    margin-bottom: -220px;
+}
+
+.hero p{
+   
+        font-weight: 400;
+        font-style: normal;
+     font-size: 46px;    
+     max-width: 540px;
+      /* height: 228; */
+      /* position-x:231 ;
+      position-y:379 ;
+      table-layout: fixed; */
+}
+
+    /* audio::-webkit-media-controls-play-button, */
+     audio::-webkit-media-controls-panel {
+     background-color: #FBD8A4;
+     /* color: #000; */
+     }
+     .audio-container{
+        background-color: #FBD8A4;
+        max-width: 500px;
+        border-radius: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-left: 20px;
+     }
+
+
+     .lakshmi-with-ganesha { 
+        background-color: #F99501;
+       padding-top:1em ;
+       padding-inline: 1rem;
+     }
+
+     .lakshmi-maawith{
+        max-width: 900px;
+        width: 100%;
+        display: block;
+        margin-inline: auto;
+     }
+     .horizontal-divider{
+        display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 800px;
+  margin-inline: auto;
+margin-bottom: 2rem;
+     }
+     .horizontal-line{
+        height: 2px;
+        width: 468px;
+        background-color: #FBD8A4;
+     }
+     .circle{
+        height: 10px;
+        width: 10px;
+        background-color: #FBD8A4;
+        border-radius: 100%;
+        align-items: center;
+        flex-shrink: 0;
+     }
+   
+    .lakshmi-with-ganesha h2 {   
+          font-family: "Style Script", serif;
+        font-size: 54px;
+        font-weight: 400;
+        text-align: center;
+     }  
+     /* .lakshmi-with-ganesha h2 {
+        font-family: "Style Script", serif;
+        font-size: 54px;
+        font-weight: 400;
+        text-align: center;
+      } */
+       .white-card-container{
+        display: flex;
+    justify-content: center;
+    align-items: center;   
+    margin-bottom: 2rem;
+    }
+     .white-card{
+        background-color: #FFFFFF;
+        max-width: 500px;
+    padding: 4rem;
+    border-radius: 24px; 
+    
+    }
+     .white-card{
+        font-size: 2rem;
+     }
+     .little-girl{
+        max-width: 260px;
+        margin-left: -5rem;
+     }
+     .lakshmi-ganesha-card{
+        background-color: #FFFFFF;
+        padding: 4rem;
+        border-radius: 24px; 
+        max-width: 900px;
+        display: flex;
+        margin-inline:auto ;
+        /* width: 100%; */
+     }
+     .lakshmi-ganesha-card img {
+        width: 50%;
+     }
+    @media(width < 840px){
+        .first{
+            display: block;
+            margin-left: auto;
+        }
+        .second, .playing-music-icon, .soulful{
+            display: none;
+        }
+        .paragraph-and-audio {
+            margin-left: 1rem;
+        }
+    .decoration{
+        margin-bottom: 0;
+    }
+    .audio-container{
+        max-width: max-content;
+    }
+    .hero p{
+        font-size: 32px;
+    }
+    .white-card p{
+        font-size: 1.5rem;
+    }
+    }
+
+    @media(width < 560px){
+        .hero p{
+            font-size: 28px;
+        }   
+        .first{
+            width: 100%;
+            max-width: 300;
+        }
+        .lakshmi-with-ganesha h2 {
+            font-size: 24px;
+        }
+        .white-card p{
+            font-size: 1rem;
+        }
+        .little-girl{
+max-width: 160px;
+        }
+        .white-card{
+            padding-block: 1rem;
+            padding-left:  2rem;
+        }
+     } 
+
